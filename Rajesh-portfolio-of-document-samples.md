@@ -1,6 +1,8 @@
-![NATURE](https://github.com/RAJESH65295/user-assitance-rajesh/blob/main/IMAGE%20NATURE.jfif)# Title of the document
+# Title of the document
 ## subtitle of document
 Here is my document
 
 | COLUM1 |COLUM2 | COLUM3 |
 --- |---|---
+
+![NATURE](https://github.com/RAJESH65295/user-assitance-rajesh/blob/main/IMAGE%20NATURE.jfif)
